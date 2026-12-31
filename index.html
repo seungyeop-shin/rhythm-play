@@ -12,14 +12,14 @@
 <meta property="og:url" content="https://seungyeop-shin.github.io/rhythm-play/">
 <meta property="og:image" content="https://seungyeop-shin.github.io/img/hanttam.jpg">
 <title>십이지 한땀</title>
-  <script type="module" crossorigin src="./assets/index-Bm9MGCQl.js"></script>
+  <script type="module" crossorigin src="./assets/index-DkNSiQQ6.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/Geometry-DxUhanVg.js">
   <link rel="modulepreload" crossorigin href="./assets/ImageSource-DXCRMsv1.js">
   <link rel="modulepreload" crossorigin href="./assets/init-CwJ_xphC.js">
   <link rel="modulepreload" crossorigin href="./assets/colorToUniform-4AOVacs_.js">
   <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-CmzxjlHU.js">
   <link rel="modulepreload" crossorigin href="./assets/Graphics-DpjTSaT2.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-DY5xhuKb.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-TNC-pDxx.css">
 </head>
 <body data-screen="loading">
 <div id="stage"></div>
@@ -31,7 +31,7 @@
 <canvas id="mini" width="160" height="160" aria-hidden="true"></canvas>
 <p id="perk-hud"></p>
 <div id="flash" aria-hidden="true"></div>
-<p id="hint" hidden><b>화면 아무 곳이나</b> 누르세요<br>큰 고리가 <em>초록 고리</em>에 겹칠 때 톡!</p>
+<div id="lanes" hidden aria-hidden="true"><i>왼쪽</i><i>오른쪽</i></div>
 <p id="loading" role="status">실 꿰는 중…</p>
 <div id="cue" hidden><b></b><i></i></div>
 <div id="banner" role="status"></div>
@@ -55,6 +55,13 @@
   <div id="slots" role="group" aria-label="꾸밀 곳"><button data-slot="hat">모자</button><button data-slot="cloth">옷</button><button data-slot="thread">실</button></div>
   <div id="items" class="chips" role="group" aria-label="꾸미기"></div>
   <button class="go" id="room-close">다 골랐어요</button>
+</section>
+
+<section id="brief" class="panel">
+  <p>새로 배워요</p>
+  <h2 id="brief-name"></h2>
+  <p id="brief-how"></p>
+  <button class="go" id="brief-go">해볼게요</button>
 </section>
 
 <section id="paused" class="panel">
