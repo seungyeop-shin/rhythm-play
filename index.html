@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#14213f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314213f'/%3E%3Cpath d='M8 24 24 8M8 8l16 16' stroke='%23d8433f' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
-<meta name="description" content="판을 깨면 십자수가 채워지는 한 손 리듬 게임. 십이지신을 모으고 꾸며 보세요.">
+<meta name="description" content="한 층 깰 때마다 십자수가 하나씩 완성되는 한 손 리듬 게임. 10층마다 십이지신을 만나요.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="십이지 한땀">
-<meta property="og:description" content="판을 깨면 십자수가 채워지는 한 손 리듬 게임. 십이지신을 모으고 꾸며 보세요.">
+<meta property="og:description" content="한 층 깰 때마다 십자수가 하나씩 완성되는 한 손 리듬 게임. 10층마다 십이지신을 만나요.">
 <meta property="og:url" content="https://seungyeop-shin.github.io/rhythm-play/">
 <meta property="og:image" content="https://seungyeop-shin.github.io/img/hanttam.jpg">
 <title>십이지 한땀</title>
-  <script type="module" crossorigin src="./assets/index-EhxHLTOT.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bm9MGCQl.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/Geometry-DxUhanVg.js">
   <link rel="modulepreload" crossorigin href="./assets/ImageSource-DXCRMsv1.js">
   <link rel="modulepreload" crossorigin href="./assets/init-CwJ_xphC.js">
   <link rel="modulepreload" crossorigin href="./assets/colorToUniform-4AOVacs_.js">
   <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-CmzxjlHU.js">
   <link rel="modulepreload" crossorigin href="./assets/Graphics-DpjTSaT2.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Cdu8x7Ot.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DY5xhuKb.css">
 </head>
 <body data-screen="loading">
 <div id="stage"></div>
@@ -39,9 +39,12 @@
 
 <main id="title" class="panel">
   <h1>십이지 한땀</h1>
+  <h2 id="floor-name"></h2>
+  <p id="hard"></p>
   <p id="lead"></p>
-  <div class="row"><div id="chapters" role="group" aria-label="도안 고르기"></div><button id="room-open">인형 방</button></div>
-  <ol id="stages"></ol>
+  <div class="row"><button class="go" id="go">시작</button><button id="room-open">인형 방</button></div>
+  <div class="row pager"><button id="down" aria-label="아래 열 층">‹</button><span><b id="page"></b> <small id="found"></small></span><button id="up" aria-label="위 열 층">›</button></div>
+  <ol id="floors"></ol>
   <nav><a href="https://seungyeop-shin.github.io/">호명파 오락실</a><a href="licenses.txt">라이선스</a></nav>
 </main>
 
