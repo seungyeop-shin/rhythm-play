@@ -12,17 +12,14 @@
 <meta property="og:url" content="https://seungyeop-shin.github.io/rhythm-play/">
 <meta property="og:image" content="https://seungyeop-shin.github.io/img/hanttam.jpg">
 <title>십이지 한땀</title>
-  <script type="module" crossorigin src="./assets/index-Covz-2QK.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/jua-C_6HBHjT.js">
-  <link rel="modulepreload" crossorigin href="./assets/save-h1HvvRg0.js">
+  <script type="module" crossorigin src="./assets/index-C_74TZKo.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/Geometry-DxUhanVg.js">
   <link rel="modulepreload" crossorigin href="./assets/ImageSource-DXCRMsv1.js">
   <link rel="modulepreload" crossorigin href="./assets/init-CwJ_xphC.js">
   <link rel="modulepreload" crossorigin href="./assets/colorToUniform-4AOVacs_.js">
   <link rel="modulepreload" crossorigin href="./assets/getTextureBatchBindGroup-CmzxjlHU.js">
   <link rel="modulepreload" crossorigin href="./assets/Graphics-DpjTSaT2.js">
-  <link rel="stylesheet" crossorigin href="./assets/jua-gLTA-0Ta.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-C_QqqMy5.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DwE9xYvL.css">
 </head>
 <body data-screen="loading">
 <div id="stage"></div>
@@ -48,7 +45,7 @@
   <div class="row"><button class="go" id="go">시작</button><button id="room-open">인형 방</button></div>
   <div class="row pager"><button id="down" aria-label="아래 열 층">‹</button><span><b id="page"></b> <small id="found"></small></span><button id="up" aria-label="위 열 층">›</button></div>
   <ol id="floors"></ol>
-  <nav><a href="https://seungyeop-shin.github.io/">호명파 오락실</a><a href="licenses.txt">라이선스</a></nav>
+  <nav><button id="tune-open">박자 맞추기</button><a href="https://seungyeop-shin.github.io/">호명파 오락실</a><a href="licenses.txt">라이선스</a></nav>
 </main>
 
 <section id="room" class="panel">
@@ -65,6 +62,15 @@
   <h2 id="brief-name"></h2>
   <p id="brief-how"></p>
   <button class="go" id="brief-go">해볼게요</button>
+</section>
+
+<section id="tune" class="panel">
+  <h2>박자 맞추기</h2>
+  <p>소리에 맞춰 화면을 톡톡 눌러주세요<br>폰마다 다른 늦음을 맞춰 드려요</p>
+  <div id="tune-ring" aria-hidden="true"><i></i><b></b></div>
+  <p id="tune-dots" aria-hidden="true"></p>
+  <p id="tune-say" role="status"></p>
+  <button id="tune-skip">건너뛰기</button>
 </section>
 
 <section id="paused" class="panel">
